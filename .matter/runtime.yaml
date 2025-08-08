@@ -1,0 +1,15 @@
+before-command: |-
+  #!/bin/bash
+  set -e
+
+  echo "Installing dependencies..."
+  yarn install
+
+  echo "Dependencies installed successfully!"
+preview-command: |-
+  #!/bin/bash
+  set -e
+
+  echo "Starting Nuxt.js development server..."
+  yarn run dev
+preview-port: 3000
